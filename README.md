@@ -17,7 +17,7 @@
 <img alt="Blue pixels" height="80" src="images/pixels.svg" /></a>
 </td>
 <td align="center" valign="top" width="33%">
-<a href="https://www.youtube.com/results?search_query=%E7%8F%BE%E5%9C%A8%E9%82%A3%E9%82%8A%E6%98%AF%E5%B9%BE%E9%BB%9E+%E9%BB%83%E5%B0%8F%E7%90%A5"><strong>🎧 My List</strong><br /><br />
+<a href="https://www.youtube.com/results?search_query=Replica+The+xx"><strong>🎧 My List</strong><br /><br />
 <img alt="Spinning record" height="80" src="images/vinyl.svg" /></a>
 </td>
 </tr>

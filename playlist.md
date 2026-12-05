@@ -1,4 +1,4 @@
-<!-- pick: 2026-12-03 | 現在那邊是幾點 — 黃小琥 -->
+<!-- pick: 2026-12-04 | Replica — The xx -->
 <div align="center">
   <img src="images/vinyl.svg" height="90" alt="Spinning record" />
   <h1>🎧 My List</h1>
@@ -7,10 +7,10 @@
 
 <table>
 <tr><td align="center" width="460">
-<sub>🎲 SONG OF THE DAY · 2026-12-03</sub>
-<h2>現在那邊是幾點</h2>
-<p>黃小琥</p>
-<a href="https://www.youtube.com/results?search_query=%E7%8F%BE%E5%9C%A8%E9%82%A3%E9%82%8A%E6%98%AF%E5%B9%BE%E9%BB%9E+%E9%BB%83%E5%B0%8F%E7%90%A5"><img src="images/play_button.svg" height="40" alt="Play on YouTube" /></a>
+<sub>🎲 SONG OF THE DAY · 2026-12-04</sub>
+<h2>Replica</h2>
+<p>The xx</p>
+<a href="https://www.youtube.com/results?search_query=Replica+The+xx"><img src="images/play_button.svg" height="40" alt="Play on YouTube" /></a>
 <br /><br />
 </td></tr>
 </table>
@@ -35,7 +35,7 @@
 <tr><td align="right"><sub>13</sub></td><td><b>思凡</b></td><td>林宥嘉</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E6%80%9D%E5%87%A1+%E6%9E%97%E5%AE%A5%E5%98%89">▶</a></td></tr>
 <tr><td align="right"><sub>14</sub></td><td><b>海浪</b></td><td>deca joins</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E6%B5%B7%E6%B5%AA+deca+joins">▶</a></td></tr>
 <tr><td align="right"><sub>15</sub></td><td><b>誰</b></td><td>蔡健雅</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E8%AA%B0+%E8%94%A1%E5%81%A5%E9%9B%85">▶</a></td></tr>
-<tr><td align="right"><sub>16</sub></td><td><b>現在那邊是幾點</b> ⭐</td><td>黃小琥</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E7%8F%BE%E5%9C%A8%E9%82%A3%E9%82%8A%E6%98%AF%E5%B9%BE%E9%BB%9E+%E9%BB%83%E5%B0%8F%E7%90%A5">▶</a></td></tr>
+<tr><td align="right"><sub>16</sub></td><td><b>現在那邊是幾點</b></td><td>黃小琥</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E7%8F%BE%E5%9C%A8%E9%82%A3%E9%82%8A%E6%98%AF%E5%B9%BE%E9%BB%9E+%E9%BB%83%E5%B0%8F%E7%90%A5">▶</a></td></tr>
 <tr><td align="right"><sub>17</sub></td><td><b>月光</b></td><td>李健</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E6%9C%88%E5%85%89+%E6%9D%8E%E5%81%A5">▶</a></td></tr>
 <tr><td align="right"><sub>18</sub></td><td><b>意外</b></td><td>薛之谦</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E6%84%8F%E5%A4%96+%E8%96%9B%E4%B9%8B%E8%B0%A6">▶</a></td></tr>
 </table>
@@ -56,7 +56,7 @@
 <tr><td align="right"><sub>09</sub></td><td><b>Vultures</b></td><td>John Mayer</td><td align="center"><a href="https://www.youtube.com/results?search_query=Vultures+John+Mayer">▶</a></td></tr>
 <tr><td align="right"><sub>10</sub></td><td><b>I Know The End</b></td><td>Phoebe Bridgers</td><td align="center"><a href="https://www.youtube.com/results?search_query=I+Know+The+End+Phoebe+Bridgers">▶</a></td></tr>
 <tr><td align="right"><sub>11</sub></td><td><b>Chateau</b></td><td>Angus &amp; Julia Stone</td><td align="center"><a href="https://www.youtube.com/results?search_query=Chateau+Angus+%26+Julia+Stone">▶</a></td></tr>
-<tr><td align="right"><sub>12</sub></td><td><b>Replica</b></td><td>The xx</td><td align="center"><a href="https://www.youtube.com/results?search_query=Replica+The+xx">▶</a></td></tr>
+<tr><td align="right"><sub>12</sub></td><td><b>Replica</b> ⭐</td><td>The xx</td><td align="center"><a href="https://www.youtube.com/results?search_query=Replica+The+xx">▶</a></td></tr>
 <tr><td align="right"><sub>13</sub></td><td><b>As It Was</b></td><td>Harry Styles</td><td align="center"><a href="https://www.youtube.com/results?search_query=As+It+Was+Harry+Styles">▶</a></td></tr>
 <tr><td align="right"><sub>14</sub></td><td><b>HOT TO GO!</b></td><td>Chappell Roan</td><td align="center"><a href="https://www.youtube.com/results?search_query=HOT+TO+GO%21+Chappell+Roan">▶</a></td></tr>
 <tr><td align="right"><sub>15</sub></td><td><b>Dancing Queen</b></td><td>ABBA</td><td align="center"><a href="https://www.youtube.com/results?search_query=Dancing+Queen+ABBA">▶</a></td></tr>
