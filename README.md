@@ -17,7 +17,7 @@
 <img alt="Blue pixels" height="80" src="images/pixels.svg" /></a>
 </td>
 <td align="center" valign="top" width="33%">
-<a href="https://www.youtube.com/results?search_query=%E6%B5%B7%E6%B5%AA+deca+joins"><strong>🎧 My List</strong><br /><br />
+<a href="https://www.youtube.com/results?search_query=%E6%9C%88%E5%85%89+%E6%9D%8E%E5%81%A5"><strong>🎧 My List</strong><br /><br />
 <img alt="Spinning record" height="80" src="images/vinyl.svg" /></a>
 </td>
 </tr>
