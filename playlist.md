@@ -1,4 +1,4 @@
-<!-- pick: 2026-12-06 | 月光 — 李健 -->
+<!-- pick: 2026-12-07 | 程艾影 — 赵雷 -->
 <div align="center">
   <img src="images/vinyl.svg" height="90" alt="Spinning record" />
   <h1>🎧 My List</h1>
@@ -7,10 +7,10 @@
 
 <table>
 <tr><td align="center" width="460">
-<sub>🎲 SONG OF THE DAY · 2026-12-06</sub>
-<h2>月光</h2>
-<p>李健</p>
-<a href="https://www.youtube.com/results?search_query=%E6%9C%88%E5%85%89+%E6%9D%8E%E5%81%A5"><img src="images/play_button.svg" height="40" alt="Play on YouTube" /></a>
+<sub>🎲 SONG OF THE DAY · 2026-12-07</sub>
+<h2>程艾影</h2>
+<p>赵雷</p>
+<a href="https://www.youtube.com/results?search_query=%E7%A8%8B%E8%89%BE%E5%BD%B1+%E8%B5%B5%E9%9B%B7"><img src="images/play_button.svg" height="40" alt="Play on YouTube" /></a>
 <br /><br />
 </td></tr>
 </table>
@@ -26,7 +26,7 @@
 <tr><td align="right"><sub>04</sub></td><td><b>像风一样自由</b></td><td>许巍</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E5%83%8F%E9%A3%8E%E4%B8%80%E6%A0%B7%E8%87%AA%E7%94%B1+%E8%AE%B8%E5%B7%8D">▶</a></td></tr>
 <tr><td align="right"><sub>05</sub></td><td><b>故鄉</b></td><td>許巍</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E6%95%85%E9%84%89+%E8%A8%B1%E5%B7%8D">▶</a></td></tr>
 <tr><td align="right"><sub>06</sub></td><td><b>私奔</b></td><td>鄭鈞</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E7%A7%81%E5%A5%94+%E9%84%AD%E9%88%9E">▶</a></td></tr>
-<tr><td align="right"><sub>07</sub></td><td><b>程艾影</b></td><td>赵雷</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E7%A8%8B%E8%89%BE%E5%BD%B1+%E8%B5%B5%E9%9B%B7">▶</a></td></tr>
+<tr><td align="right"><sub>07</sub></td><td><b>程艾影</b> ⭐</td><td>赵雷</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E7%A8%8B%E8%89%BE%E5%BD%B1+%E8%B5%B5%E9%9B%B7">▶</a></td></tr>
 <tr><td align="right"><sub>08</sub></td><td><b>风犬少年的天空</b></td><td>旅行团乐队</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E9%A3%8E%E7%8A%AC%E5%B0%91%E5%B9%B4%E7%9A%84%E5%A4%A9%E7%A9%BA+%E6%97%85%E8%A1%8C%E5%9B%A2%E4%B9%90%E9%98%9F">▶</a></td></tr>
 <tr><td align="right"><sub>09</sub></td><td><b>日落</b></td><td>孫燕姿</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E6%97%A5%E8%90%BD+%E5%AD%AB%E7%87%95%E5%A7%BF">▶</a></td></tr>
 <tr><td align="right"><sub>10</sub></td><td><b>不安小姐</b></td><td>徐佳瑩</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E4%B8%8D%E5%AE%89%E5%B0%8F%E5%A7%90+%E5%BE%90%E4%BD%B3%E7%91%A9">▶</a></td></tr>
@@ -36,7 +36,7 @@
 <tr><td align="right"><sub>14</sub></td><td><b>海浪</b></td><td>deca joins</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E6%B5%B7%E6%B5%AA+deca+joins">▶</a></td></tr>
 <tr><td align="right"><sub>15</sub></td><td><b>誰</b></td><td>蔡健雅</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E8%AA%B0+%E8%94%A1%E5%81%A5%E9%9B%85">▶</a></td></tr>
 <tr><td align="right"><sub>16</sub></td><td><b>現在那邊是幾點</b></td><td>黃小琥</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E7%8F%BE%E5%9C%A8%E9%82%A3%E9%82%8A%E6%98%AF%E5%B9%BE%E9%BB%9E+%E9%BB%83%E5%B0%8F%E7%90%A5">▶</a></td></tr>
-<tr><td align="right"><sub>17</sub></td><td><b>月光</b> ⭐</td><td>李健</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E6%9C%88%E5%85%89+%E6%9D%8E%E5%81%A5">▶</a></td></tr>
+<tr><td align="right"><sub>17</sub></td><td><b>月光</b></td><td>李健</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E6%9C%88%E5%85%89+%E6%9D%8E%E5%81%A5">▶</a></td></tr>
 <tr><td align="right"><sub>18</sub></td><td><b>意外</b></td><td>薛之谦</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E6%84%8F%E5%A4%96+%E8%96%9B%E4%B9%8B%E8%B0%A6">▶</a></td></tr>
 </table>
 </div>
