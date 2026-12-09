@@ -17,7 +17,7 @@
 <img alt="Blue pixels" height="80" src="images/pixels.svg" /></a>
 </td>
 <td align="center" valign="top" width="33%">
-<a href="https://www.youtube.com/results?search_query=%E7%A8%8B%E8%89%BE%E5%BD%B1+%E8%B5%B5%E9%9B%B7"><strong>🎧 My List</strong><br /><br />
+<a href="https://www.youtube.com/results?search_query=RIDE+HYBS"><strong>🎧 My List</strong><br /><br />
 <img alt="Spinning record" height="80" src="images/vinyl.svg" /></a>
 </td>
 </tr>
