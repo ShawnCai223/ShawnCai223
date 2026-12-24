@@ -1,4 +1,4 @@
-<!-- pick: 2026-12-23 | Ode To My Family — The Cranberries -->
+<!-- pick: 2026-12-24 | Unravel — TK from 凛として時雨 -->
 <div align="center">
   <img src="images/vinyl.svg" height="90" alt="Spinning record" />
   <h1>🎧 My List</h1>
@@ -7,10 +7,10 @@
 
 <table>
 <tr><td align="center" width="460">
-<sub>🎲 SONG OF THE DAY · 2026-12-23</sub>
-<h2>Ode To My Family</h2>
-<p>The Cranberries</p>
-<a href="https://www.youtube.com/results?search_query=Ode+To+My+Family+The+Cranberries"><img src="images/play_button.svg" height="40" alt="Play on YouTube" /></a>
+<sub>🎲 SONG OF THE DAY · 2026-12-24</sub>
+<h2>Unravel</h2>
+<p>TK from 凛として時雨</p>
+<a href="https://www.youtube.com/results?search_query=Unravel+TK+from+%E5%87%9B%E3%81%A8%E3%81%97%E3%81%A6%E6%99%82%E9%9B%A8"><img src="images/play_button.svg" height="40" alt="Play on YouTube" /></a>
 <br /><br />
 </td></tr>
 </table>
@@ -46,7 +46,7 @@
 <table width="600">
 <tr><th align="right" width="40">#</th><th align="left" width="300">Song</th><th align="left" width="220">Artist</th><th width="40"></th></tr>
 <tr><td align="right"><sub>01</sub></td><td><b>Runaway</b></td><td>Kanye West</td><td align="center"><a href="https://www.youtube.com/results?search_query=Runaway+Kanye+West">▶</a></td></tr>
-<tr><td align="right"><sub>02</sub></td><td><b>Ode To My Family</b> ⭐</td><td>The Cranberries</td><td align="center"><a href="https://www.youtube.com/results?search_query=Ode+To+My+Family+The+Cranberries">▶</a></td></tr>
+<tr><td align="right"><sub>02</sub></td><td><b>Ode To My Family</b></td><td>The Cranberries</td><td align="center"><a href="https://www.youtube.com/results?search_query=Ode+To+My+Family+The+Cranberries">▶</a></td></tr>
 <tr><td align="right"><sub>03</sub></td><td><b>Where Is My Mind?</b></td><td>Pixies</td><td align="center"><a href="https://www.youtube.com/results?search_query=Where+Is+My+Mind%3F+Pixies">▶</a></td></tr>
 <tr><td align="right"><sub>04</sub></td><td><b>Blinding Lights</b></td><td>The Weeknd</td><td align="center"><a href="https://www.youtube.com/results?search_query=Blinding+Lights+The+Weeknd">▶</a></td></tr>
 <tr><td align="right"><sub>05</sub></td><td><b>Heat Waves</b></td><td>Glass Animals</td><td align="center"><a href="https://www.youtube.com/results?search_query=Heat+Waves+Glass+Animals">▶</a></td></tr>
@@ -70,7 +70,7 @@
 <tr><th align="right" width="40">#</th><th align="left" width="300">Song</th><th align="left" width="220">Artist</th><th width="40"></th></tr>
 <tr><td align="right"><sub>01</sub></td><td><b>Liekkas</b></td><td>Sofia Jannok</td><td align="center"><a href="https://www.youtube.com/results?search_query=Liekkas+Sofia+Jannok">▶</a></td></tr>
 <tr><td align="right"><sub>02</sub></td><td><b>여행</b></td><td>볼빨간사춘기</td><td align="center"><a href="https://www.youtube.com/results?search_query=%EC%97%AC%ED%96%89+%EB%B3%BC%EB%B9%A8%EA%B0%84%EC%82%AC%EC%B6%98%EA%B8%B0">▶</a></td></tr>
-<tr><td align="right"><sub>03</sub></td><td><b>Unravel</b></td><td>TK from 凛として時雨</td><td align="center"><a href="https://www.youtube.com/results?search_query=Unravel+TK+from+%E5%87%9B%E3%81%A8%E3%81%97%E3%81%A6%E6%99%82%E9%9B%A8">▶</a></td></tr>
+<tr><td align="right"><sub>03</sub></td><td><b>Unravel</b> ⭐</td><td>TK from 凛として時雨</td><td align="center"><a href="https://www.youtube.com/results?search_query=Unravel+TK+from+%E5%87%9B%E3%81%A8%E3%81%97%E3%81%A6%E6%99%82%E9%9B%A8">▶</a></td></tr>
 <tr><td align="right"><sub>04</sub></td><td><b>SPIRAL</b></td><td>She Her Her Hers</td><td align="center"><a href="https://www.youtube.com/results?search_query=SPIRAL+She+Her+Her+Hers">▶</a></td></tr>
 <tr><td align="right"><sub>05</sub></td><td><b>RIDE</b></td><td>HYBS</td><td align="center"><a href="https://www.youtube.com/results?search_query=RIDE+HYBS">▶</a></td></tr>
 <tr><td align="right"><sub>06</sub></td><td><b>DtMF</b></td><td>Bad Bunny</td><td align="center"><a href="https://www.youtube.com/results?search_query=DtMF+Bad+Bunny">▶</a></td></tr>
