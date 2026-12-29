@@ -1,4 +1,4 @@
-<!-- pick: 2026-12-27 | DtMF — Bad Bunny -->
+<!-- pick: 2026-12-28 | Chateau — Angus & Julia Stone -->
 <div align="center">
   <img src="images/vinyl.svg" height="90" alt="Spinning record" />
   <h1>🎧 My List</h1>
@@ -7,10 +7,10 @@
 
 <table>
 <tr><td align="center" width="460">
-<sub>🎲 SONG OF THE DAY · 2026-12-27</sub>
-<h2>DtMF</h2>
-<p>Bad Bunny</p>
-<a href="https://www.youtube.com/results?search_query=DtMF+Bad+Bunny"><img src="images/play_button.svg" height="40" alt="Play on YouTube" /></a>
+<sub>🎲 SONG OF THE DAY · 2026-12-28</sub>
+<h2>Chateau</h2>
+<p>Angus &amp; Julia Stone</p>
+<a href="https://www.youtube.com/results?search_query=Chateau+Angus+%26+Julia+Stone"><img src="images/play_button.svg" height="40" alt="Play on YouTube" /></a>
 <br /><br />
 </td></tr>
 </table>
@@ -55,7 +55,7 @@
 <tr><td align="right"><sub>08</sub></td><td><b>Style</b></td><td>Taylor Swift</td><td align="center"><a href="https://www.youtube.com/results?search_query=Style+Taylor+Swift">▶</a></td></tr>
 <tr><td align="right"><sub>09</sub></td><td><b>Vultures</b></td><td>John Mayer</td><td align="center"><a href="https://www.youtube.com/results?search_query=Vultures+John+Mayer">▶</a></td></tr>
 <tr><td align="right"><sub>10</sub></td><td><b>I Know The End</b></td><td>Phoebe Bridgers</td><td align="center"><a href="https://www.youtube.com/results?search_query=I+Know+The+End+Phoebe+Bridgers">▶</a></td></tr>
-<tr><td align="right"><sub>11</sub></td><td><b>Chateau</b></td><td>Angus &amp; Julia Stone</td><td align="center"><a href="https://www.youtube.com/results?search_query=Chateau+Angus+%26+Julia+Stone">▶</a></td></tr>
+<tr><td align="right"><sub>11</sub></td><td><b>Chateau</b> ⭐</td><td>Angus &amp; Julia Stone</td><td align="center"><a href="https://www.youtube.com/results?search_query=Chateau+Angus+%26+Julia+Stone">▶</a></td></tr>
 <tr><td align="right"><sub>12</sub></td><td><b>Replica</b></td><td>The xx</td><td align="center"><a href="https://www.youtube.com/results?search_query=Replica+The+xx">▶</a></td></tr>
 <tr><td align="right"><sub>13</sub></td><td><b>As It Was</b></td><td>Harry Styles</td><td align="center"><a href="https://www.youtube.com/results?search_query=As+It+Was+Harry+Styles">▶</a></td></tr>
 <tr><td align="right"><sub>14</sub></td><td><b>HOT TO GO!</b></td><td>Chappell Roan</td><td align="center"><a href="https://www.youtube.com/results?search_query=HOT+TO+GO%21+Chappell+Roan">▶</a></td></tr>
@@ -73,7 +73,7 @@
 <tr><td align="right"><sub>03</sub></td><td><b>Unravel</b></td><td>TK from 凛として時雨</td><td align="center"><a href="https://www.youtube.com/results?search_query=Unravel+TK+from+%E5%87%9B%E3%81%A8%E3%81%97%E3%81%A6%E6%99%82%E9%9B%A8">▶</a></td></tr>
 <tr><td align="right"><sub>04</sub></td><td><b>SPIRAL</b></td><td>She Her Her Hers</td><td align="center"><a href="https://www.youtube.com/results?search_query=SPIRAL+She+Her+Her+Hers">▶</a></td></tr>
 <tr><td align="right"><sub>05</sub></td><td><b>RIDE</b></td><td>HYBS</td><td align="center"><a href="https://www.youtube.com/results?search_query=RIDE+HYBS">▶</a></td></tr>
-<tr><td align="right"><sub>06</sub></td><td><b>DtMF</b> ⭐</td><td>Bad Bunny</td><td align="center"><a href="https://www.youtube.com/results?search_query=DtMF+Bad+Bunny">▶</a></td></tr>
+<tr><td align="right"><sub>06</sub></td><td><b>DtMF</b></td><td>Bad Bunny</td><td align="center"><a href="https://www.youtube.com/results?search_query=DtMF+Bad+Bunny">▶</a></td></tr>
 </table>
 </div>
 
