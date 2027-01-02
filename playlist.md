@@ -1,4 +1,4 @@
-<!-- pick: 2026-12-31 | 月光 — 李健 -->
+<!-- pick: 2027-01-01 | Where Is My Mind? — Pixies -->
 <div align="center">
   <img src="images/vinyl.svg" height="90" alt="Spinning record" />
   <h1>🎧 My List</h1>
@@ -7,10 +7,10 @@
 
 <table>
 <tr><td align="center" width="460">
-<sub>🎲 SONG OF THE DAY · 2026-12-31</sub>
-<h2>月光</h2>
-<p>李健</p>
-<a href="https://www.youtube.com/results?search_query=%E6%9C%88%E5%85%89+%E6%9D%8E%E5%81%A5"><img src="images/play_button.svg" height="40" alt="Play on YouTube" /></a>
+<sub>🎲 SONG OF THE DAY · 2027-01-01</sub>
+<h2>Where Is My Mind?</h2>
+<p>Pixies</p>
+<a href="https://www.youtube.com/results?search_query=Where+Is+My+Mind%3F+Pixies"><img src="images/play_button.svg" height="40" alt="Play on YouTube" /></a>
 <br /><br />
 </td></tr>
 </table>
@@ -36,7 +36,7 @@
 <tr><td align="right"><sub>14</sub></td><td><b>海浪</b></td><td>deca joins</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E6%B5%B7%E6%B5%AA+deca+joins">▶</a></td></tr>
 <tr><td align="right"><sub>15</sub></td><td><b>誰</b></td><td>蔡健雅</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E8%AA%B0+%E8%94%A1%E5%81%A5%E9%9B%85">▶</a></td></tr>
 <tr><td align="right"><sub>16</sub></td><td><b>現在那邊是幾點</b></td><td>黃小琥</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E7%8F%BE%E5%9C%A8%E9%82%A3%E9%82%8A%E6%98%AF%E5%B9%BE%E9%BB%9E+%E9%BB%83%E5%B0%8F%E7%90%A5">▶</a></td></tr>
-<tr><td align="right"><sub>17</sub></td><td><b>月光</b> ⭐</td><td>李健</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E6%9C%88%E5%85%89+%E6%9D%8E%E5%81%A5">▶</a></td></tr>
+<tr><td align="right"><sub>17</sub></td><td><b>月光</b></td><td>李健</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E6%9C%88%E5%85%89+%E6%9D%8E%E5%81%A5">▶</a></td></tr>
 <tr><td align="right"><sub>18</sub></td><td><b>意外</b></td><td>薛之谦</td><td align="center"><a href="https://www.youtube.com/results?search_query=%E6%84%8F%E5%A4%96+%E8%96%9B%E4%B9%8B%E8%B0%A6">▶</a></td></tr>
 </table>
 </div>
@@ -47,7 +47,7 @@
 <tr><th align="right" width="40">#</th><th align="left" width="300">Song</th><th align="left" width="220">Artist</th><th width="40"></th></tr>
 <tr><td align="right"><sub>01</sub></td><td><b>Runaway</b></td><td>Kanye West</td><td align="center"><a href="https://www.youtube.com/results?search_query=Runaway+Kanye+West">▶</a></td></tr>
 <tr><td align="right"><sub>02</sub></td><td><b>Ode To My Family</b></td><td>The Cranberries</td><td align="center"><a href="https://www.youtube.com/results?search_query=Ode+To+My+Family+The+Cranberries">▶</a></td></tr>
-<tr><td align="right"><sub>03</sub></td><td><b>Where Is My Mind?</b></td><td>Pixies</td><td align="center"><a href="https://www.youtube.com/results?search_query=Where+Is+My+Mind%3F+Pixies">▶</a></td></tr>
+<tr><td align="right"><sub>03</sub></td><td><b>Where Is My Mind?</b> ⭐</td><td>Pixies</td><td align="center"><a href="https://www.youtube.com/results?search_query=Where+Is+My+Mind%3F+Pixies">▶</a></td></tr>
 <tr><td align="right"><sub>04</sub></td><td><b>Blinding Lights</b></td><td>The Weeknd</td><td align="center"><a href="https://www.youtube.com/results?search_query=Blinding+Lights+The+Weeknd">▶</a></td></tr>
 <tr><td align="right"><sub>05</sub></td><td><b>Heat Waves</b></td><td>Glass Animals</td><td align="center"><a href="https://www.youtube.com/results?search_query=Heat+Waves+Glass+Animals">▶</a></td></tr>
 <tr><td align="right"><sub>06</sub></td><td><b>ocean eyes</b></td><td>Billie Eilish</td><td align="center"><a href="https://www.youtube.com/results?search_query=ocean+eyes+Billie+Eilish">▶</a></td></tr>
